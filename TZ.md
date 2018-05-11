@@ -22,6 +22,7 @@
 
 
 Фрагмент сессии приложения:
+
 Начальный экран:
 ### ### ### ### ### ### ### ### ### ### Welcome to the game 100 matches!
 ### ### ### ### ### ### ### ### ### # I am a robot that will be against you!
