@@ -23,11 +23,14 @@
 
 Фрагмент сессии приложения:
 Начальный экран:
-                                            Welcome to the game 100 matches!
-                                          I am a robot that will be against you!
-                                               Choose how you want to go: 2
+### ### ### ### ### ### ### ### ### ### ### ## Welcome to the game 100 matches!
+### ### ### ### ### ### ### ### ### ### ### I am a robot that will be against you!
+### ### ### ### ### ### ### ### ### ### ### ### Choose how you want to go: 2
 Игровое поле: 
-                           I took: 7                     Left:  93                  Your move: 3
-                           I took: 1                     Left:  89                  Your move: 10
-                           // Так далее
+### ### ### ### ### ### ## I took: 7                     Left:  93                  Your move: 3
+### ### ### ### ### ### ## I took: 1                     Left:  89                  Your move: 10
+### ### ### ### ### ### ## // Так далее
+### ### ### ### ### ### ## I took: 3                     Left:  1                   Your move: 1
+Конечный экран(результат игры):
+### ### ### ### ### ### ### ### ### ###  You lose!(бегущая строка)
 
